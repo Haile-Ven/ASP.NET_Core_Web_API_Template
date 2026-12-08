@@ -1,0 +1,6 @@
+@ASP.NET_Core_Web_API_Template_HostAddress = http://localhost:5192
+
+GET {{ASP.NET_Core_Web_API_Template_HostAddress}}/ASP.NET_Core_Web_API_Template/
+Accept: application/json
+
+###
