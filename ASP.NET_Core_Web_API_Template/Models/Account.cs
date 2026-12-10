@@ -7,10 +7,8 @@ namespace ASP.NET_Core_Web_API.Models
     public class Account : IdentityUser<string>
     {
         [Required]
-        [Column(TypeName = "timestamp with time zone")]
         public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
 
-        [Column(TypeName = "timestamp with time zone")]
         public DateTime? UpdatedDate { get; set; }
 
         [Required]

@@ -106,8 +106,9 @@ namespace ASP.NET_Core_Web_API
             builder.Services.AddScoped<EndpointDiscoveryService>();
 
             builder.Services.AddDbContext<AppDbContext>(options =>
-                options.UseNpgsql(builder.Configuration.GetConnectionString("ASP.NET_Core_Web_API_Connection")));
-
+                options.UseNpgsql(builder.Configuration.GetConnectionString("ASP.NET_Core_Web_API_Connection"))); // postgres
+                //options.UseMySQL(builder.Configuration.GetConnectionString("ASP.NET_Core_Web_API_Connection"))); // mysql
+                //options.UseSqlServer(builder.Configuration.GetConnectionString("ASP.NET_Core_Web_API_Connection"))); // mssql
             var app = builder.Build();
 
             app.UseSwagger();
